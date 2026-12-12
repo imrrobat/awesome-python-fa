@@ -125,6 +125,7 @@
 - [huggingsound](https://github.com/alisiahkoohi/huggingsound) - کتابخانه‌ای برای پیاده‌سازی speech recognition با مدل‌های HuggingFace.
 - [parsi-nlp](https://github.com/sobhe/parsi-nlp) - ابزارهای پردازش زبان طبیعی فارسی شامل tokenizer، POS tagging و غیره.
 - [hazm](https://github.com/sobhe/hazm) - کتابخانه‌ی NLP برای زبان فارسی شامل tokenization، stemming و ... .
+- [perke](https://github.com/alirezatheh/perke) - کتابخانه‌ی استخراج نظارت‌نشده کلیدواژه فارسی با ۵ الگوریتم گراف‌محور و رسم نمودارهای بومی راست‌به‌چپ.
 - [deep-persian](https://github.com/VanaDev/Deep-Persian) - ابزار deep learning برای زبان فارسی با پشتیبانی از ترجمه و classification.
 - [persiantools](https://github.com/valiha/persiantools) - ابزارهایی برای کار با تاریخ شمسی، اعداد فارسی و تبدیل‌ها.
 - [khayyam](https://github.com/pylover/khayyam) - کتابخانه‌ای برای مدیریت تاریخ شمسی در پایتون.
